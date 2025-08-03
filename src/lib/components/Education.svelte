@@ -7,7 +7,7 @@
 	<div class="flex-1 ">
 				<Banner
 					location={"Norwegian University of Science and Technology - NTNU"}
-					title={"Applied Physics and Mathematics - Masters Degree Programm"}
+					title={"Master of Science (MSc), Applied Physics and Mathematics"}
 					timespan={"2024 - 2029"}
 					description={""}
 				/>
